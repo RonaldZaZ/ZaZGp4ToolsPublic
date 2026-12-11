@@ -1,0 +1,24 @@
+name: Wish
+description: An idea or something you miss.
+title: "[Wish] "
+labels: ["wish", "needs triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What would you use it for, or what is hard now without it?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ZaZ GP4 Tools version
+      description: "Help > About in the tool."
+      placeholder: "1.80.5"
