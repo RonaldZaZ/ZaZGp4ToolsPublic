@@ -1,0 +1,76 @@
+name: Bug report
+description: Something does not work, crashes or looks wrong.
+title: "[Bug] "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing. One problem per report, please; that makes it easier to follow up.
+  - type: input
+    id: version
+    attributes:
+      label: ZaZ GP4 Tools version
+      description: "Help > About in the tool, for example 1.80.5."
+      placeholder: "1.80.5"
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Mod or track set
+      description: Which mod (and track set, if any) were you using? Write "none" for plain GP4.
+      placeholder: "F1-2026"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Starting a mod (CSM)
+        - Loading a track set (TSM)
+        - In the game
+        - Mod builder
+        - Slimtex
+        - Explorer add-ons (WAD folder, texture previews)
+        - Installing or updating
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The steps, so we can do the same.
+      placeholder: |
+        1. Started F1-2026
+        2. Chose Melbourne, practice
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: The exact error text helps. A screenshot says more than a description; drag it in here.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        Open `%APPDATA%\ZaZ Gp4 Tools\logs\` (paste it in the Explorer address bar), zip the newest files from `runs\` and `gp4\`, and drag the zip in here.
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      description: GP4 version, GPxPatch yes/no, Windows or Steam Deck/Linux.
+      placeholder: "GP4 1.02, GPxPatch 4.52, Windows 11"
